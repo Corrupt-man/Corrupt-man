@@ -1,114 +1,139 @@
-<div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · corrupt-man</sub></p>
-<h1>Abdullah Arshad</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Software Engineer</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/corrupt-man">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/179834488?v=4" width="180" alt="Abdullah Arshad GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · Python · C++</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>72 contributions · 10 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Software Engineer</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>72</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<!-- PROFILE HEADER -->
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=corrupt-man"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Abdullah Arshad GitHub proof metrics" />
-</picture></a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007BFF&height=220&section=header&text=Abdullah%20Arshad&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=16"/>
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&repos=corrupt-man%2FPolynomial-Calculator%2Ccorrupt-man%2FCorrupt-man%2Ccorrupt-man%2FLab8_Ecommerce_Gallery%2Ccorrupt-man%2FEV-power-manager-Djanjo-version&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&repos=corrupt-man%2FPolynomial-Calculator%2Ccorrupt-man%2FCorrupt-man%2Ccorrupt-man%2FLab8_Ecommerce_Gallery%2Ccorrupt-man%2FEV-power-manager-Djanjo-version&v=recruiter-projects-1&mode=dark" width="100%" alt="Abdullah Arshad selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Corrupt-man/Polynomial-Calculator">Polynomial-Calculator</a></h3>
-<p>A basic calculator for basic polynomial operations including integration. The mission is to apply the linked list concept, a good data structure for t</p>
-<p><sub>C++ · ⭐ 2 · 🍴 0</sub></p>
-<p><a href="https://github.com/Corrupt-man/Polynomial-Calculator">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Corrupt-man/Corrupt-man">Corrupt-man</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Corrupt-man/Lab8_Ecommerce_Gallery">Lab8_Ecommerce_Gallery</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Corrupt-man/EV-power-manager-Djanjo-version">EV-power-manager-Djanjo-version</a></h3><p>Different segment EVs have different charging properties. So Eco Pro make all of properties i.e: charger, charging time, SOC, &amp; battery condition mana</p><p><sub>Open source · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
+<!-- ANIMATED TYPING -->
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Abdullah Arshad technology stack" />
-</picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Through+Code;Passionate+About+Software+Development;Always+Learning+Something+New" alt="Typing SVG"/>
 </p>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>HTML</strong><br /><sub>37% of public code</sub></td>
-<td width="25%" align="center"><strong>Python</strong><br /><sub>36% of public code</sub></td>
-<td width="25%" align="center"><strong>C++</strong><br /><sub>19% of public code</sub></td>
-<td width="25%" align="center"><strong>CSS</strong><br /><sub>8% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=corrupt-man&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179834488%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Abdullah Arshad contribution activity" />
-</picture>
+  <img src="https://komarev.com/ghpvc/?username=Corrupt-man&label=PROFILE+VIEWS&color=007BFF&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/Corrupt-man?style=for-the-badge&color=007BFF&label=FOLLOWERS"/>
 </p>
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/corrupt-man">GitHub</a></td>
-</tr>
-</table>
+## 👨‍💻 About Me
 
-<p align="center"><sub>Abdullah Arshad · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=corrupt-man">GitSkins</a></sub></p>
+```javascript
+const abdullah = {
+    name: "Abdullah Arshad",
+    username: "Corrupt-man",
+    role: "Aspiring Software Developer",
+    interests: [
+        "Web Development",
+        "Software Engineering",
+        "Artificial Intelligence",
+        "Problem Solving"
+    ],
+    currentlyLearning: [
+        "React",
+        "Backend Development",
+        "Software Architecture"
+    ],
+    goal: "Build software that solves real-world problems"
+};
+```
+
+- 🔭 Working on software development projects.
+- 🌱 Continuously learning new technologies.
+- 💡 Interested in building practical and innovative solutions.
+- 🤝 Open to collaboration and learning opportunities.
+- ⚡ Turning ideas into working software.
+
+---
+
+## 🛠️ Languages & Technologies
+
+### Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
+</p>
+
+### Frameworks & Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,django,bootstrap&theme=dark"/>
+</p>
+
+### Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Repository |
+|:---|:---:|
+| 🚗 AutoCare Pro – Vehicle Maintenance System | [View Project](https://github.com/Corrupt-man/AutoCare-Pro-Vehicle-Service-N-Maintenance-System-) |
+| 🔨 Online Bidding Platform | [View Project](https://github.com/Corrupt-man/Online-Bidding-Platform) |
+| 🍔 Food Chain Django Project | [View Project](https://github.com/Corrupt-man/FoOd_Chain_Django_Project) |
+| 🧮 Polynomial Calculator | [View Project](https://github.com/Corrupt-man/Polynomial-Calculator) |
+| ⚡ EV Power Manager | [View Project](https://github.com/Corrupt-man/EV-power-manager-Djanjo-version) |
+| 🌐 Student Portfolio | [View Project](https://github.com/Corrupt-man/StudentPortfolio) |
+
+<p align="center">
+  <a href="https://github.com/Corrupt-man?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Projects-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Corrupt-man&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Corrupt-man&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Corrupt-man&theme=github-dark-blue&hide_border=true"/>
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Corrupt-man&bg_color=0d1117&color=38bdf8&line=007bff&point=ffffff&area=true&hide_border=true"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Corrupt-man">
+    <img src="https://img.shields.io/badge/GitHub-Corrupt--man-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Every line of code is an opportunity to create something meaningful."</i>
+</p>
+
+<h3 align="center">
+  ⭐ Thanks for visiting my profile! ⭐
+</h3>
+
+<!-- PROFILE FOOTER -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007BFF&height=120&section=footer"/>
+</p>
