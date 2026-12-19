@@ -1,139 +1,190 @@
 
-<!-- PROFILE HEADER -->
+<!-- MIDNIGHT AURORA THEME -->
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007BFF&height=220&section=header&text=Abdullah%20Arshad&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=16"/>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10152D,50:4338CA,100:0891B2&height=220&section=header&text=Abdullah%20Arshad&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20ENGINEERING%20%7C%20DEVELOPMENT%20%7C%20QUALITY&descSize=13&descAlignY=57&animation=fadeIn"/>
+
+<img width="130" src="https://avatars.githubusercontent.com/u/179834488?v=4&s=256"/>
+
+<h2>Building Software with Purpose.</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=1300&color=38BDF8&center=true&vCenter=true&width=500&height=42&lines=Software+Engineering+Student;Design.+Develop.+Test.+Improve.;Solving+Problems+Through+Code."/>
+
+<br/>
+
+<a href="https://github.com/Corrupt-man?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_PROJECTS-4338CA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<img src="https://img.shields.io/github/followers/Corrupt-man?style=for-the-badge&label=FOLLOWERS&color=0891B2&labelColor=10152D"/>
+
+<img src="https://komarev.com/ghpvc/?username=Corrupt-man&label=PROFILE+VIEWS&color=4338CA&style=for-the-badge"/>
+
+<p>
+<a href="#about-me">About</a> •
+<a href="#technology-stack">Tech Stack</a> •
+<a href="#selected-projects">Projects</a> •
+<a href="#development-activity">Activity</a>
 </p>
 
-<!-- ANIMATED TYPING -->
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Through+Code;Passionate+About+Software+Development;Always+Learning+Something+New" alt="Typing SVG"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Corrupt-man&label=PROFILE+VIEWS&color=007BFF&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Corrupt-man?style=for-the-badge&color=007BFF&label=FOLLOWERS"/>
-</p>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-```javascript
-const abdullah = {
-    name: "Abdullah Arshad",
-    username: "Corrupt-man",
-    role: "Aspiring Software Developer",
-    interests: [
-        "Web Development",
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Problem Solving"
-    ],
-    currentlyLearning: [
-        "React",
-        "Backend Development",
-        "Software Architecture"
-    ],
-    goal: "Build software that solves real-world problems"
-};
+I'm a Software Engineering student passionate about building functional, well-structured applications and solving real-world problems through technology.
+
+```yaml
+Developer:
+  Name: Abdullah Arshad
+  Username: Corrupt-man
+  Role: Software Engineering Student
+  Focus:
+    - Software Development
+    - Software Design & Architecture
+    - Web Engineering
+    - Software Quality & Testing
+    - Problem Solving
+  Mindset: Learn. Build. Test. Improve.
 ```
 
-- 🔭 Working on software development projects.
-- 🌱 Continuously learning new technologies.
-- 💡 Interested in building practical and innovative solutions.
-- 🤝 Open to collaboration and learning opportunities.
-- ⚡ Turning ideas into working software.
-
 ---
 
-## 🛠️ Languages & Technologies
+## Technology Stack
+
+<div align="center">
 
 ### Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark"/>
 
-### Frameworks & Development
+### Web Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,django,bootstrap&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,react,django&theme=dark"/>
 
 ### Development Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+
+### Database
+
+<img src="https://img.shields.io/badge/SQL-4338CA?style=for-the-badge&logo=databricks&logoColor=white"/>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-| Project | Repository |
-|:---|:---:|
-| 🚗 AutoCare Pro – Vehicle Maintenance System | [View Project](https://github.com/Corrupt-man/AutoCare-Pro-Vehicle-Service-N-Maintenance-System-) |
-| 🔨 Online Bidding Platform | [View Project](https://github.com/Corrupt-man/Online-Bidding-Platform) |
-| 🍔 Food Chain Django Project | [View Project](https://github.com/Corrupt-man/FoOd_Chain_Django_Project) |
-| 🧮 Polynomial Calculator | [View Project](https://github.com/Corrupt-man/Polynomial-Calculator) |
-| ⚡ EV Power Manager | [View Project](https://github.com/Corrupt-man/EV-power-manager-Djanjo-version) |
-| 🌐 Student Portfolio | [View Project](https://github.com/Corrupt-man/StudentPortfolio) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <a href="https://github.com/Corrupt-man?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<h3>🚗 AutoCare Pro</h3>
+
+Vehicle Service & Maintenance System.
+
+<a href="https://github.com/Corrupt-man/AutoCare-Pro-Vehicle-Service-N-Maintenance-System-">
+<img src="https://img.shields.io/badge/View_Project-4338CA?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🍽️ Food Chain</h3>
+
+Django-based web application project.
+
+<a href="https://github.com/Corrupt-man/FoOd_Chain_Django_Project">
+<img src="https://img.shields.io/badge/View_Project-0891B2?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🧮 Polynomial Calculator</h3>
+
+Programming and mathematical problem solving.
+
+<a href="https://github.com/Corrupt-man/Polynomial-Calculator">
+<img src="https://img.shields.io/badge/View_Project-0891B2?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🛍️ E-commerce Gallery</h3>
+
+Web engineering and frontend development.
+
+<a href="https://github.com/Corrupt-man/Lab8_Ecommerce_Gallery">
+<img src="https://img.shields.io/badge/View_Project-4338CA?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Corrupt-man?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-10152D?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## Development Activity
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Corrupt-man&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Corrupt-man&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8"/>
-</p>
+<div align="center">
 
----
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Corrupt-man&theme=tokyonight"/>
 
-## 🔥 Contribution Streak
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Corrupt-man&theme=tokyonight"/>
 
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Corrupt-man&theme=github-dark-blue&hide_border=true"/>
-</p>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Corrupt-man&theme=tokyonight"/>
 
----
+</div>
 
-## 📈 Contribution Activity
+### Contribution Streak
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Corrupt-man&bg_color=0d1117&color=38bdf8&line=007bff&point=ffffff&area=true&hide_border=true"/>
-</p>
+<div align="center">
+
+<img width="85%" src="https://streak-stats.demolab.com/?user=Corrupt-man&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
-## 🌐 Connect With Me
+## Currently Exploring
 
-<p align="center">
-  <a href="https://github.com/Corrupt-man">
-    <img src="https://img.shields.io/badge/GitHub-Corrupt--man-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- 🌐 Full-stack web development
+- 🏗️ Software architecture and design
+- 🧪 Software quality assurance and testing
+- 🧠 Artificial intelligence concepts
+- 💻 Data structures and algorithms
 
 ---
 
-<p align="center">
-  <i>"Every line of code is an opportunity to create something meaningful."</i>
-</p>
+## Connect With Me
 
-<h3 align="center">
-  ⭐ Thanks for visiting my profile! ⭐
-</h3>
+<div align="center">
 
-<!-- PROFILE FOOTER -->
+<a href="https://github.com/Corrupt-man">
+<img src="https://img.shields.io/badge/GitHub-Corrupt--man-4338CA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007BFF&height=120&section=footer"/>
-</p>
+<h3>Let's Build Something Meaningful.</h3>
+
+<i>Always learning. Always improving.</i>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10152D,50:4338CA,100:0891B2&height=110&section=footer"/>
+
+</div>
